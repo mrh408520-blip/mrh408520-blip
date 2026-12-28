@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/devops-brand.svg" width="100%" alt="Harshit — DevOps Command Center"/>
+<img src="./assets/devops-border.svg" width="100%" alt="Harshit — DevOps Command Center"/>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-12324a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://harshit-portfolio.themrhstudio.dpdns.org/)
 [![MRH Studio](https://img.shields.io/badge/MRH_STUDIO-12324a?style=for-the-badge&logo=github)](https://github.com/MRH-Studio)
