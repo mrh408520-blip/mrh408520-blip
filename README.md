@@ -52,7 +52,11 @@ workflow: build / test / deploy / maintain
 ### 05 / Achievement center
 
 <!-- achievements:start -->
-[View earned GitHub achievements](https://github.com/mrh408520-blip?tab=achievements)
+<div align="center">
+
+<a href="https://github.com/mrh408520-blip?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="100" alt="Achievement: Pull Shark"/></a>
+
+</div>
 <!-- achievements:end -->
 
 ### 06 / Development activity
