@@ -49,7 +49,13 @@ workflow: build / test / deploy / maintain
 ![MongoDB](https://img.shields.io/badge/MongoDB-102438?style=for-the-badge&logo=mongodb&logoColor=78cfff)
 ![MySQL](https://img.shields.io/badge/MySQL-102438?style=for-the-badge&logo=mysql&logoColor=78cfff)
 
-### 05 / Development activity
+### 05 / Achievement center
+
+<!-- achievements:start -->
+[View earned GitHub achievements](https://github.com/mrh408520-blip?tab=achievements)
+<!-- achievements:end -->
+
+### 06 / Development activity
 
 [View GitHub contributions and repository activity](https://github.com/mrh408520-blip#year-list-container)
 
