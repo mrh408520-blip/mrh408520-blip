@@ -1,16 +1,58 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mrh408520-blip/mrh408520-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/devops-command.svg" width="100%" alt="Harshit — DevOps Command Center"/>
 
-Here are some ideas to get you started:
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-12324a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://harshit-portfolio.themrhstudio.dpdns.org/)
+[![MRH Studio](https://img.shields.io/badge/MRH_STUDIO-12324a?style=for-the-badge&logo=github)](https://github.com/MRH-Studio)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### 01 / Engineering console
+
+```yaml
+operator: Mr. Harshit
+organization: MRH Studio
+focus:
+  - AI-assisted software development
+  - Containerized web applications
+  - Cloud infrastructure and automation
+workflow: build / test / deploy / maintain
+```
+
+### 02 / Organization
+
+<a href="https://github.com/MRH-Studio"><img src="https://raw.githubusercontent.com/MRH-Studio/.github/main/profile/logo.svg" width="64" align="left" alt="MRH Studio"/></a>
+
+**[MRH Studio](https://github.com/MRH-Studio)** — Founder-led digital product development, infrastructure and automation.
+
+[Explore organization repositories](https://github.com/orgs/MRH-Studio/repositories)
+
+### 03 / Product deployments
+
+| Application | Focus | Website |
+| :--- | :--- | :--- |
+| MRH PDF Hub | Document platform | [Explore](https://mrh-pdf-hub.themrhstudio.dpdns.org/) |
+| MRH Study Hub | Education | [Explore](https://mrh-study-hub.themrhstudio.dpdns.org/) |
+| Shubh Lakshmi Properties | Real estate | [Explore](https://shubh-lakshmi-property.themrhstudio.dpdns.org/) |
+| MRH Study Portal | Learning | [Explore](https://mrh-study-portal.themrhstudio.dpdns.org/) |
+
+### 04 / Infrastructure stack
+
+![Docker](https://img.shields.io/badge/Docker-102438?style=for-the-badge&logo=docker&logoColor=78cfff)
+![Linux](https://img.shields.io/badge/Linux-102438?style=for-the-badge&logo=linux&logoColor=78cfff)
+![Oracle_Cloud](https://img.shields.io/badge/Oracle_Cloud-102438?style=for-the-badge&logo=oraclecloud&logoColor=78cfff)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-102438?style=for-the-badge&logo=cloudflare&logoColor=78cfff)
+![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-102438?style=for-the-badge&logo=githubactions&logoColor=78cfff)
+![n8n](https://img.shields.io/badge/n8n-102438?style=for-the-badge&logo=n8n&logoColor=78cfff)
+![Python](https://img.shields.io/badge/Python-102438?style=for-the-badge&logo=python&logoColor=78cfff)
+![JavaScript](https://img.shields.io/badge/JavaScript-102438?style=for-the-badge&logo=javascript&logoColor=78cfff)
+![MongoDB](https://img.shields.io/badge/MongoDB-102438?style=for-the-badge&logo=mongodb&logoColor=78cfff)
+![MySQL](https://img.shields.io/badge/MySQL-102438?style=for-the-badge&logo=mysql&logoColor=78cfff)
+
+### 05 / Development activity
+
+[View GitHub contributions and repository activity](https://github.com/mrh408520-blip#year-list-container)
+
+---
+
+<div align="center"><sub>MRH STUDIO · ENGINEER / AUTOMATE / DEPLOY</sub></div>
