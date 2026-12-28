@@ -21,7 +21,7 @@ workflow: build / test / deploy / maintain
 
 ### 02 / Organization
 
-<a href="https://github.com/MRH-Studio"><img src="https://raw.githubusercontent.com/MRH-Studio/.github/main/profile/logo.svg" width="64" align="left" alt="MRH Studio"/></a>
+<a href="https://github.com/MRH-Studio"><img src="https://raw.githubusercontent.com/MRH-Studio/.github/main/profile/logo-animated.svg" width="64" align="left" alt="MRH Studio"/></a>
 
 **[MRH Studio](https://github.com/MRH-Studio)** — Founder-led digital product development, infrastructure and automation.
 
